@@ -1,0 +1,7 @@
+discord.py>=2.0.0
+python-dotenv
+crewai
+crewai-tools
+PyGithub
+duckduckgo-search
+anthropic
